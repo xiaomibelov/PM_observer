@@ -1,0 +1,82 @@
+{
+  "contour": "feature/canvas-workspace-bootstrap",
+  "role": "executor",
+  "status": "DEGRADED",
+  "date": "2026-12-14",
+  "target": {
+    "root": "/Users/mac/agents_place/canvas",
+    "realpath": "/Users/mac/agents_place/canvas",
+    "canonical_root": "/Users/mac/agents_place/canvas",
+    "git": {
+      "worktree": true,
+      "branch": "main",
+      "head": null,
+      "head_status": "UNBORN",
+      "remotes": [],
+      "commit_created": false
+    }
+  },
+  "source": {
+    "root": "/Users/mac/agents_place/kimi_PM",
+    "realpath": "/Users/mac/agents_place/kimi_PM",
+    "access": "read-only",
+    "root_git_worktree": false,
+    "unchanged": true,
+    "unchanged_evidence": "7/7 controlled SHA-256 values match the initial snapshot; SOURCE root has no Git status/diff"
+  },
+  "created_files": [
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    ".planning/contours/feature/canvas-workspace-bootstrap/PLAN.md",
+    ".planning/contours/feature/canvas-workspace-bootstrap/BASELINE_AUDIT.md",
+    ".planning/contours/feature/canvas-workspace-bootstrap/RAG_PREFLIGHT.md",
+    ".planning/contours/feature/canvas-workspace-bootstrap/ACCESS_PREFLIGHT.md",
+    ".planning/contours/feature/canvas-workspace-bootstrap/HANDOFF.md",
+    ".planning/contours/feature/canvas-workspace-bootstrap/STATE.json"
+  ],
+  "modified_files": [],
+  "git_metadata_created": ".git/",
+  "checks": {
+    "distinct_realpaths": "PASS",
+    "approved_file_map_only": "PASS",
+    "no_remote_or_commit": "PASS",
+    "no_product_or_runtime_directories": "PASS",
+    "no_symlinks_or_source_dependencies": "PASS",
+    "no_old_canonical_or_delivery_paths": "PASS",
+    "no_secret_values_detected": "PASS",
+    "required_files_not_ignored": "PASS",
+    "source_control_hashes_unchanged": "PASS",
+    "json_valid": "PASS",
+    "markdown_links_valid": "PASS",
+    "product_build_tests": "NOT_APPLICABLE"
+  },
+  "preflight": {
+    "processmap_agent_runtime": "UNAVAILABLE_READ_FROM_SOURCE_CONTRACT",
+    "skill_check": "PASS",
+    "rag": "DEGRADED",
+    "rag_exit_code": 2,
+    "rag_error": "RAG_CONFIG_ERROR: configured default RAG_SEARCH_INDEX_BALANCED.json does not exist",
+    "obsidian_context": "PARTIAL_CONTEXT",
+    "obsidian_required_root": "/srv/obsidian/project-atlas/ProcessMap",
+    "obsidian_required_root_status": "NOT_FOUND"
+  },
+  "mirror": {
+    "status": "MIRROR_BLOCKED",
+    "script": "/Users/mac/agents_place/kimi_PM/tools/pm-agent-mirror-report.sh",
+    "reason": "Script does not exist; no Obsidian write was attempted"
+  },
+  "limitations": [
+    "RAG prior art was not obtained because the configured default index is missing",
+    "Current /srv Obsidian notes were unavailable; historical SOURCE mirror notes were read only as supplemental context",
+    "processmap-agent was not registered in the runtime skill registry",
+    "Mirror handoff was not written because the required script is absent",
+    "SOURCE root is not a Git worktree; unchanged proof covers controlled files, not a full byte-level snapshot of nested repositories"
+  ],
+  "next_recommended_contour": {
+    "id": "audit/canvas-package-hostadapter-extraction",
+    "scope": "Separate read-only audit and PLAN for reusable @processmap/canvas and HostAdapter",
+    "immediate_code_transfer": false,
+    "execution_approval_required": true
+  }
+}

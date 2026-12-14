@@ -1,0 +1,147 @@
+{
+  "contour": "audit/canvas-reuse-boundary",
+  "role": "planner/auditor",
+  "status": "DEGRADED",
+  "date": "2026-12-14",
+  "scope": "Read-only ProcessMap canvas reuse audit and subsequent bounded implementation plan",
+  "target": {
+    "root": "/Users/mac/agents_place/canvas",
+    "realpath": "/Users/mac/agents_place/canvas",
+    "write_root": "/Users/mac/agents_place/canvas/.planning/contours/audit/canvas-reuse-boundary",
+    "git": {
+      "worktree": true,
+      "branch": "main",
+      "head": null,
+      "head_status": "UNBORN",
+      "remotes": [],
+      "status_before": "Existing untracked baseline files only",
+      "status_after": "Same baseline plus the ten audit documents",
+      "diff_name_only": [],
+      "diff_cached_name_only": [],
+      "diffstat": "",
+      "commit_created": false
+    },
+    "existing_baseline_modified": false
+  },
+  "source": {
+    "root": "/Users/mac/agents_place/kimi_PM",
+    "realpath": "/Users/mac/agents_place/kimi_PM",
+    "root_git_worktree": false,
+    "access": "read-only",
+    "frontend_repo": "/Users/mac/agents_place/kimi_PM/.canonical/corp/processmap-frontend",
+    "branch": "feature/browser-run-contract",
+    "head": "8f92f5cb1bc2b424b493c04ab8e5b885f1031727",
+    "remote_origin": "https://gitlab.cyberchef.tech/kitchen/vv-processmap/processmap-frontend.git",
+    "tracked_status_before_after": "clean",
+    "untracked_before_after": [
+      "tools/browser-run/USAGE.md",
+      "tools/browser-run/lib/contract.mjs",
+      "tools/browser-run/lib/execute.mjs",
+      "tools/browser-run/lib/viewportGlobalSetup.mjs",
+      "tools/browser-run/playwright.config.mjs",
+      "tools/browser-run/registry.json",
+      "tools/browser-run/run.mjs",
+      "tools/browser-run/tests/cli.test.mjs",
+      "tools/browser-run/tests/contract.test.mjs"
+    ],
+    "canvas_baseline": "HEAD_AND_MATCHING_LOCAL_CONTENT",
+    "mixed_working_tree": false,
+    "product_files_changed": [],
+    "git_mutations": [],
+    "unchanged_evidence": "Nested frontend HEAD, tracked status, diffs and untracked list are identical before and after; no full byte-level snapshot of the non-Git SOURCE root was taken"
+  },
+  "product_changes": {
+    "present": false,
+    "product_code_created": false,
+    "adapter_code_created": false,
+    "package_manifest_created": false,
+    "frontend_skeleton_created": false,
+    "dependencies_installed": false,
+    "source_copy_or_runtime_binding_created": false
+  },
+  "created_documents": [
+    ".planning/contours/audit/canvas-reuse-boundary/PLAN.md",
+    ".planning/contours/audit/canvas-reuse-boundary/RAG_PREFLIGHT.md",
+    ".planning/contours/audit/canvas-reuse-boundary/CANVAS_CAPABILITY_INVENTORY.md",
+    ".planning/contours/audit/canvas-reuse-boundary/CANVAS_DEPENDENCY_MAP.md",
+    ".planning/contours/audit/canvas-reuse-boundary/HOST_ADAPTER_CONTRACT.md",
+    ".planning/contours/audit/canvas-reuse-boundary/EXTRACTION_OPTIONS.md",
+    ".planning/contours/audit/canvas-reuse-boundary/IMPLEMENTATION_PLAN.md",
+    ".planning/contours/audit/canvas-reuse-boundary/PARITY_TEST_PLAN.md",
+    ".planning/contours/audit/canvas-reuse-boundary/HANDOFF.md",
+    ".planning/contours/audit/canvas-reuse-boundary/STATE.json"
+  ],
+  "modified_existing_files": [],
+  "recommendation": {
+    "option": "A",
+    "package": "@processmap/canvas",
+    "owner_location": "processmap-frontend/packages/processmap-canvas",
+    "observer_consumption": "versioned npm/tarball artifact with source commit provenance",
+    "host_adapters": [
+      "ProcessMapAdapter",
+      "ObserverAdapter"
+    ],
+    "source_runtime_binding_allowed": false
+  },
+  "checks": {
+    "distinct_realpaths": "PASS",
+    "approved_file_map_only": "PASS",
+    "all_ten_required_documents_present": "PASS",
+    "markdown_local_links": "PASS",
+    "placeholder_scan": "PASS",
+    "no_symlinks": "PASS",
+    "source_tracked_diff_empty_after": "PASS",
+    "source_untracked_inventory_unchanged": "PASS",
+    "target_remote_absent": "PASS",
+    "no_git_mutations": "PASS",
+    "json_valid": "PASS",
+    "product_build_tests": "NOT_RUN_READ_ONLY_AUDIT",
+    "runtime_performance_measurement": "NOT_MEASURED"
+  },
+  "preflight": {
+    "processmap_agent_runtime": "UNAVAILABLE_IN_SKILL_REGISTRY",
+    "skill_check": "PASS",
+    "rag": "DEGRADED",
+    "rag_exit_code": 2,
+    "rag_error": "RAG_CONFIG_ERROR: configured RAG_SEARCH_INDEX_BALANCED.json does not exist",
+    "obsidian_required_root": "/srv/obsidian/project-atlas/ProcessMap",
+    "obsidian_required_root_status": "NOT_FOUND",
+    "obsidian_context": "PARTIAL_CONTEXT",
+    "historical_mirror_read_only": true,
+    "notes_read": [
+      "EPIC BOARD.md",
+      "ACTIVE TASKS.md",
+      "Diagram Property Overlays Performance Audit.md",
+      "Diagram Baseline No Overlays Canvas Profile.md",
+      "10_Canvas_adapter_source_map.md"
+    ],
+    "user_performance_deviation": "Historical baseline note reports a subjectively slow canvas after five performance-fix contours despite REVIEW_PASS; formal review is not treated as user performance acceptance"
+  },
+  "mirror": {
+    "status": "MIRROR_BLOCKED",
+    "script": "/Users/mac/agents_place/kimi_PM/tools/pm-agent-mirror-report.sh",
+    "reason": "Script does not exist; safe interface could not be inspected; no mirror write was attempted"
+  },
+  "limitations": [
+    "RAG prior art was unavailable because the configured index is missing",
+    "Current /srv Obsidian root was unavailable; historical SOURCE mirror notes were supplemental only",
+    "processmap-agent was not registered in the runtime skill registry; AGENTS contracts were read directly and pm-skill-check passed",
+    "Mirror handoff was not written because the required script is absent",
+    "Static audit only: no ProcessMap/Observer runtime, build, E2E or performance scenario was executed",
+    "SOURCE root is not a Git worktree; unchanged proof covers the inspected nested frontend repo, not every byte of all SOURCE archives",
+    "A versioned artifact distribution channel is required before the Observer vertical slice"
+  ],
+  "open_gates": [
+    "Separate owner approval for the next execution contour",
+    "Isolated SOURCE worktree and permission to add characterization tests/evidence",
+    "Package owner/public API approval before extraction",
+    "Versioned artifact distribution approval before Observer canvas integration",
+    "Separate approvals for watcher, MCP, tray and schema generation after vertical slice"
+  ],
+  "next_recommended_contour": {
+    "id": "feature/canvas-characterization-baseline",
+    "scope": "Characterization tests, real pointer scenarios and performance baseline before any canvas code movement",
+    "started": false,
+    "execution_approval_required": true
+  }
+}
